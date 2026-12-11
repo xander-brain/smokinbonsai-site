@@ -158,7 +158,7 @@ button.btn{border:1px solid var(--accent);cursor:pointer}
 <div class="row"><button class="btn" id="buy-send" type="button">Send request</button><button class="btn ghost" id="buy-cancel" type="button">Cancel</button></div>
 <p id="buy-note" class="note" style="margin-top:10px"></p>
 </div>
-<p class="note" style="margin-top:20px">Prefer email? Write to SmokinBonsai@gmail.com with the tree you're interested in.</p>
+<p class="note" style="margin-top:20px">Prefer email? Write to Dave@SmokinBonsai.com with the tree you're interested in.</p>
 
 <div id="owner" class="owner-box" hidden>
 <h3 style="margin-top:0">Owner tools</h3>
@@ -184,16 +184,16 @@ button.btn{border:1px solid var(--accent);cursor:pointer}
 <label class="field">Your name (optional)<input id="ask-name" maxlength="80"></label>
 <label class="field">Your question<textarea id="ask-q" rows="4" maxlength="1000"></textarea></label>
 <div class="row"><button class="btn" id="ask-send" type="button">Send question</button></div>
-<p id="ask-note" class="note" style="margin-top:10px">You can also message @SmokinBonsai on Instagram or email SmokinBonsai@gmail.com.</p>
+<p id="ask-note" class="note" style="margin-top:10px">You can also message @SmokinBonsai on Instagram or email Dave@SmokinBonsai.com.</p>
 </div>
 <div class="card" id="ask-owner" style="max-width:620px;margin:28px 0 0" hidden>
 <h3>Questions from visitors</h3>
 <p class="note">Only you see this part.</p>
 <div id="ask-list"><p class="note">No questions yet.</p></div>
 </div>
-<p style="margin-top:20px"><a class="btn" href="mailto:SmokinBonsai@gmail.com?subject=Bonsai%20question">Or email a question</a></p>
-<p class="note" style="margin-top:20px">SmokinBonsai@gmail.com &middot; Instagram @SmokinBonsai &middot; Space Coast, Florida</p></div></div></section>
-<footer style="padding:40px 16px;text-align:center;font-family:Helvetica,Arial,sans-serif;font-size:13px;color:var(--muted)">Smokin' Bonsai &middot; Bonsai &middot; Patience &middot; Cigars<br><a href="https://www.instagram.com/smokinbonsai/" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/profile.php?id=61596812730051" rel="noopener">Facebook</a> &middot; <a href="https://www.youtube.com/@SmokinBonsai" rel="noopener">YouTube</a> &middot; <a href="mailto:SmokinBonsai@gmail.com">SmokinBonsai@gmail.com</a></footer>
+<p style="margin-top:20px"><a class="btn" href="mailto:Dave@SmokinBonsai.com?subject=Bonsai%20question">Or email a question</a></p>
+<p class="note" style="margin-top:20px">Dave@SmokinBonsai.com &middot; Instagram @SmokinBonsai &middot; Space Coast, Florida</p></div></div></section>
+<footer style="padding:40px 16px;text-align:center;font-family:Helvetica,Arial,sans-serif;font-size:13px;color:var(--muted)">Smokin' Bonsai &middot; Bonsai &middot; Patience &middot; Cigars<br><a href="https://www.instagram.com/smokinbonsai/" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/profile.php?id=61596812730051" rel="noopener">Facebook</a> &middot; <a href="https://www.youtube.com/@SmokinBonsai" rel="noopener">YouTube</a> &middot; <a href="mailto:Dave@SmokinBonsai.com">Dave@SmokinBonsai.com</a></footer>
 <script>
 (function(){
   var m=new Date().getMonth();document.querySelectorAll('.month').forEach(function(c){if(+c.dataset.m===m){c.classList.add('now');var t=c.querySelector('.tag');t.textContent='This month \u00b7 '+t.textContent;}});
@@ -215,7 +215,7 @@ button.btn{border:1px solid var(--accent);cursor:pointer}
 (function(){
   var $=function(id){return document.getElementById(id);};
   var saleStatus=$("sale-status"), listingsEl=$("listings");
-  if(!window.claude||!window.claude.use){saleStatus.textContent="Want to know what\u2019s on the bench right now? Email SmokinBonsai@gmail.com or message @smokinbonsai on Instagram.";return;}
+  if(!window.claude||!window.claude.use){saleStatus.textContent="Want to know what\u2019s on the bench right now? Email Dave@SmokinBonsai.com or message @smokinbonsai on Instagram.";return;}
   var state={listings:[],isOwner:false,uid:null,buyFor:null};
   function money(n){return typeof n==="number"&&isFinite(n)?"$"+n.toLocaleString("en-US"):"";}
   function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
@@ -224,7 +224,7 @@ button.btn{border:1px solid var(--accent);cursor:pointer}
 
   Promise.all([claude.use("db"),claude.use("user"),claude.use("assets")]).then(async function(r){
     var db=r[0],user=r[1],assets=r[2];
-    if(!db){saleStatus.textContent="Trees for sale are posted on Instagram @SmokinBonsai. Email SmokinBonsai@gmail.com to ask what is available.";return;}
+    if(!db){saleStatus.textContent="Trees for sale are posted on Instagram @SmokinBonsai. Email Dave@SmokinBonsai.com to ask what is available.";return;}
     state.isOwner=user?await user.isOwner().catch(function(){return false;}):false;
     state.uid=user?await user.id().catch(function(){return null;}):null;
 
@@ -256,13 +256,13 @@ button.btn{border:1px solid var(--accent);cursor:pointer}
       });
     }
 
-    var timer=setTimeout(function(){if(!state.listings.length)saleStatus.textContent="Trees for sale can't be reached right now. Try again later, or email SmokinBonsai@gmail.com.";},10000);
+    var timer=setTimeout(function(){if(!state.listings.length)saleStatus.textContent="Trees for sale can't be reached right now. Try again later, or email Dave@SmokinBonsai.com.";},10000);
     db.collection("listings").onSnapshot(function(snap){
       if(!snap.metadata.fromCache)clearTimeout(timer);
       state.listings=snap.docs.map(function(d){var x=Object.assign({},d.data());x.id=d.id;return x;})
         .sort(function(a,b){return String(b.createdAt||"").localeCompare(String(a.createdAt||""));});
       renderListings();
-    },function(){clearTimeout(timer);saleStatus.textContent="Trees for sale can't be loaded right now. Email SmokinBonsai@gmail.com instead.";});
+    },function(){clearTimeout(timer);saleStatus.textContent="Trees for sale can't be loaded right now. Email Dave@SmokinBonsai.com instead.";});
 
     function openBuy(l){
       state.buyFor=l;$("buy-tree").textContent=l.name||"this tree";$("buy-note").textContent="";
@@ -273,7 +273,7 @@ button.btn{border:1px solid var(--accent);cursor:pointer}
       var l=state.buyFor,name=$("buy-name").value.trim(),contact=$("buy-contact").value.trim(),msg=$("buy-msg").value.trim(),note=$("buy-note");
       if(!l)return;
       if(!name||!contact){note.textContent="Please add your name and an email or phone number.";return;}
-      if(!state.uid){note.textContent="Please sign in to send a request, or email SmokinBonsai@gmail.com.";return;}
+      if(!state.uid){note.textContent="Please sign in to send a request, or email Dave@SmokinBonsai.com.";return;}
       var btn=$("buy-send");btn.disabled=true;note.textContent="Sending…";
       try{
         var ref=db.doc("requests/"+state.uid);var snap=await ref.get();
@@ -281,7 +281,7 @@ button.btn{border:1px solid var(--accent);cursor:pointer}
         prev.push({listingId:l.id,treeName:l.name||"",price:typeof l.price==="number"?l.price:null,message:msg,at:new Date().toISOString(),handled:false});
         await ref.set({name:name,contact:contact,items:prev,updatedAt:new Date().toISOString()});
         note.textContent="Request sent. I'll be in touch soon.";$("buy-msg").value="";
-      }catch(e){note.textContent="That didn't go through. Please email SmokinBonsai@gmail.com instead.";}
+      }catch(e){note.textContent="That didn't go through. Please email Dave@SmokinBonsai.com instead.";}
       btn.disabled=false;
     };
 
@@ -332,30 +332,30 @@ button.btn{border:1px solid var(--accent);cursor:pointer}
       var q=$("ask-q").value.trim(),n=$("ask-name").value.trim(),note=$("ask-note");
       if(!q){note.textContent="Type your question first.";return;}
       var body=q+(n?"\n\n- "+n:"");
-      var url="mailto:SmokinBonsai@gmail.com?subject="+encodeURIComponent("Bonsai question"+(n?" from "+n:""))+"&body="+encodeURIComponent(body);
+      var url="mailto:Dave@SmokinBonsai.com?subject="+encodeURIComponent("Bonsai question"+(n?" from "+n:""))+"&body="+encodeURIComponent(body);
       note.textContent="Your email app should open with the question filled in. Just tap Send. If nothing opened, ";
       var a=document.createElement("a");a.href=url;a.textContent="tap here";note.appendChild(a);
-      note.appendChild(document.createTextNode(", or email it to SmokinBonsai@gmail.com or message @SmokinBonsai on Instagram."));
+      note.appendChild(document.createTextNode(", or email it to Dave@SmokinBonsai.com or message @SmokinBonsai on Instagram."));
       window.location.href=url;
     };
     return;
   }
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
   Promise.all([claude.use("db"),claude.use("user")]).then(async function(r){
-    var db=r[0],user=r[1];if(!db){$("ask-send").onclick=function(){var q=$("ask-q").value.trim(),note=$("ask-note");if(!q){note.textContent="Type your question first.";return;}note.textContent="";var t=document.createTextNode("Tap here to send it by email: ");var a=document.createElement("a");a.href="mailto:SmokinBonsai@gmail.com?subject="+encodeURIComponent("Bonsai question")+"&body="+encodeURIComponent(q);a.target="_blank";a.rel="noopener";a.textContent="SmokinBonsai@gmail.com";note.appendChild(t);note.appendChild(a);};return;}
+    var db=r[0],user=r[1];if(!db){$("ask-send").onclick=function(){var q=$("ask-q").value.trim(),note=$("ask-note");if(!q){note.textContent="Type your question first.";return;}note.textContent="";var t=document.createTextNode("Tap here to send it by email: ");var a=document.createElement("a");a.href="mailto:Dave@SmokinBonsai.com?subject="+encodeURIComponent("Bonsai question")+"&body="+encodeURIComponent(q);a.target="_blank";a.rel="noopener";a.textContent="Dave@SmokinBonsai.com";note.appendChild(t);note.appendChild(a);};return;}
     var owner=user?await user.isOwner().catch(function(){return false;}):false;
     var uid=user?await user.id().catch(function(){return null;}):null;
     $("ask-send").onclick=async function(){
       var q=$("ask-q").value.trim(),name=$("ask-name").value.trim(),note=$("ask-note");
       if(!q){note.textContent="Type your question first.";return;}
-      if(!uid){note.textContent="Please sign in to send a question, or email SmokinBonsai@gmail.com.";return;}
+      if(!uid){note.textContent="Please sign in to send a question, or email Dave@SmokinBonsai.com.";return;}
       var b=$("ask-send");b.disabled=true;note.textContent="Sending\u2026";
       try{var ref=db.doc("questions/"+uid);var s=await ref.get();
         var items=s.exists&&Array.isArray(s.data().items)?s.data().items.slice(-19).map(function(x){return Object.assign({},x);}):[];
         items.push({q:q,at:new Date().toISOString(),answered:false});
         await ref.set({name:name,items:items,updatedAt:new Date().toISOString()});
         note.textContent="Question sent. Thanks for asking.";$("ask-q").value="";
-      }catch(e){note.textContent="That didn't go through. Please email SmokinBonsai@gmail.com instead.";}
+      }catch(e){note.textContent="That didn't go through. Please email Dave@SmokinBonsai.com instead.";}
       b.disabled=false;
     };
     if(!owner)return;
