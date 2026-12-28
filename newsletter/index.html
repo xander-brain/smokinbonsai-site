@@ -7,10 +7,19 @@
 <title>Smokin Bonsai | Newsletter</title>
 <!-- Live 12/28/2026.
      KIT SIGNUP ADDRESS: if it ever changes, replace https://smokin-bonsai.kit.com/79ea43bf4a everywhere below, nothing else. -->
-<meta http-equiv="refresh" content="0; url=https://smokin-bonsai.kit.com/79ea43bf4a">
+<meta http-equiv="refresh" content="2; url=https://smokin-bonsai.kit.com/79ea43bf4a">
 <link rel="canonical" href="https://smokin-bonsai.kit.com/79ea43bf4a">
 <link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
-<script>location.replace("https://smokin-bonsai.kit.com/79ea43bf4a");</script>
+<script>
+/* Adds where the visitor came from (?s=ig, fb or yt; none = website or QR sign) and the week (its Monday), so signups can be counted by app and by weekly hook. */
+(function(){
+  var kit="https://smokin-bonsai.kit.com/79ea43bf4a", names={ig:"instagram",fb:"facebook",yt:"youtube"};
+  var s=new URLSearchParams(location.search).get("s"), d=new Date();
+  d.setDate(d.getDate()-(d.getDay()+6)%7);
+  var week=d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);
+  location.replace(kit+"?utm_source="+(names[s]||"website-or-sign")+"&utm_medium=newsletter-link&utm_campaign=week-"+week);
+})();
+</script>
 <style>body{font-family:Georgia,"Times New Roman",serif;background:#f6f3ec;color:#1f2a22;text-align:center;padding:64px 20px}a{color:#8a3b1f}</style>
 </head>
 <body>
