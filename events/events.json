@@ -2,18 +2,116 @@
   "as_of": "2026-12-31",
   "source": "Smokin Bot weekly list (Thursdays)",
   "events": [
-    {"start": "2027-01-09", "end": "2027-01-09", "when": "Sat Jan 9, 12-2 PM", "title": "Bonsai & Cheers Jade Bonsai Workshop", "place": "Celebration Brewing Company, Kissimmee", "price": "$80.63", "url": "https://www.eventbrite.com/e/bonsai-cheers-at-celebration-brewing-jade-bonsai-workshop-tickets-2004993035141"},
-    {"start": "2027-01-09", "end": "2027-02-20", "when": "Jan 9 or 16 and Feb 13 or 20, 12 PM", "title": "KAWA Bonsai Society monthly meeting", "place": "Schley's Bonsai, DeLand", "note": "Sources disagree on the date, so confirm with the host.", "url": "https://www.facebook.com/groups/KawaBonsai/"},
-    {"start": "2027-01-10", "end": "2027-01-10", "when": "Sun Jan 10, 11:30 AM-1:30 PM", "title": "Bonsai & Cheers Albino White Jade Bonsai", "place": "Intracoastal Brewing Company, Melbourne", "price": "$80.25", "sold_out": true, "url": "https://www.eventbrite.com/e/bonsai-cheers-at-intracoastal-brewing-albino-white-jade-bonsai-tickets-2007740552038"},
-    {"start": "2027-01-15", "end": "2027-01-15", "when": "Fri Jan 15, 12-6 PM", "title": "Bonsai Society of Brevard Member Study Group", "place": "Members only", "note": "Confirm with host.", "url": "https://bonsai-bsf.com/content.aspx?page_id=4091&club_id=685910&item_id=3177065"},
-    {"start": "2027-01-16", "end": "2027-02-20", "when": "Sat Jan 16 and Sat Feb 20, 10 AM", "title": "Central Florida Bonsai Club monthly meeting", "place": "UF/IFAS Orange County Extension, Orlando", "note": "Confirm with host.", "url": "https://centralfloridabonsaiclub.com/club-info/meeting-location/"},
-    {"start": "2027-01-16", "end": "2027-02-20", "when": "Sat Jan 16 and Sat Feb 20, 10 AM-12 PM", "title": "Schley's Bring Your Own Tree Workshop", "place": "DeLand", "price": "$45 per tree", "note": "Confirm with host.", "url": "https://schleysbonsai.com/products/bring-your-own-tree-workshop"},
-    {"start": "2027-01-16", "end": "2027-01-16", "when": "Sat Jan 16, 1-4 PM", "title": "Bonsai Society of Brevard January meeting", "place": "St. Timothy's Lutheran Church, Melbourne", "note": "Public welcome.", "url": "https://bonsai-bsf.com/content.aspx?page_id=4091&club_id=685910&item_id=3148706"},
-    {"start": "2027-01-17", "end": "2027-01-17", "when": "Sun Jan 17, 2-4 PM", "title": "Beginner Bonsai Workshop with Elemental Nursery", "place": "Harry P. Leu Gardens, Orlando", "price": "$83.47-$92.55", "url": "https://www.eventbrite.com/e/beginner-bonsai-workshop-with-elemental-nursery-tickets-2004604855084"},
-    {"start": "2027-01-17", "end": "2027-01-17", "when": "Sun Jan 17, 2-4 PM", "title": "Bonsai & Cheers Yaupon Holly Bonsai", "place": "Zymarium Meadery, Orlando", "price": "$79.88", "url": "https://www.eventbrite.com/e/bonsai-cheers-at-zymarium-meadery-yaupon-holly-bonsai-tickets-2007690382981"},
-    {"start": "2027-01-24", "end": "2027-01-24", "when": "Sun Jan 24, 11:30 AM-1:30 PM", "title": "Bonsai & Cheers Chinese Elm Bonsai Workshop", "place": "Home State Brewing Co., Winter Garden", "price": "$79.88", "sold_out": true, "url": "https://www.eventbrite.com/e/bonsai-cheers-at-home-state-brewing-chinese-elm-bonsai-workshop-tickets-2005316919889"},
-    {"start": "2027-02-14", "end": "2027-02-14", "when": "Sun Feb 14, 2-4 PM", "title": "Bonsai & Cheers Red Cedar Forest", "place": "Zymarium Meadery, Orlando", "price": "$79.88", "url": "https://www.eventbrite.com/e/bonsai-cheers-at-zymarium-meadery-red-cedar-forest-tickets-2007691524395"},
-    {"start": "2027-02-20", "end": "2027-02-20", "when": "Sat Feb 20, 1-4 PM", "title": "Bonsai Society of Brevard February meeting", "place": "Usually St. Timothy's Lutheran Church, Melbourne", "note": "Confirm with host.", "url": "https://bonsai-bsf.com/content.aspx?page_id=22&club_id=685910&module_id=804962"},
-    {"start": "2027-02-27", "end": "2027-02-27", "when": "Sat Feb 27, 12-2 PM", "title": "Bonsai & Cheers Crepe Myrtle Bonsai", "place": "Ivanhoe Park Brewing Company, Orlando", "price": "$79.88", "url": "https://www.eventbrite.com/e/bonsai-cheers-at-ivanhoe-park-lager-house-crepe-myrtle-bonsai-tickets-2007689409068"}
+    {
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "when": "Sat Jan 9, 12-2 PM",
+      "title": "Bonsai & Cheers Jade Bonsai Workshop",
+      "place": "Celebration Brewing Company, Kissimmee",
+      "price": "$80.63",
+      "url": "https://www.eventbrite.com/e/bonsai-cheers-at-celebration-brewing-jade-bonsai-workshop-tickets-2004993035141"
+    },
+    {
+      "start": "2027-01-09",
+      "end": "2027-02-20",
+      "when": "Jan 9 or 16 and Feb 13 or 20, 12 PM",
+      "title": "KAWA Bonsai Society monthly meeting",
+      "place": "Schley's Bonsai, DeLand",
+      "note": "Sources disagree on the date, so confirm with the host.",
+      "url": "https://www.facebook.com/groups/KawaBonsai/"
+    },
+    {
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "when": "Sun Jan 10, 11:30 AM-1:30 PM",
+      "title": "Bonsai & Cheers Albino White Jade Bonsai",
+      "place": "Intracoastal Brewing Company, Melbourne",
+      "price": "$80.25",
+      "sold_out": true,
+      "url": "https://www.eventbrite.com/e/bonsai-cheers-at-intracoastal-brewing-albino-white-jade-bonsai-tickets-2007740552038"
+    },
+    {
+      "start": "2027-01-16",
+      "end": "2027-02-20",
+      "when": "Sat Jan 16 and Sat Feb 20, 10 AM",
+      "title": "Central Florida Bonsai Club monthly meeting",
+      "place": "UF/IFAS Orange County Extension, Orlando",
+      "note": "Confirm with host.",
+      "url": "https://centralfloridabonsaiclub.com/club-info/meeting-location/"
+    },
+    {
+      "start": "2027-01-16",
+      "end": "2027-02-20",
+      "when": "Sat Jan 16 and Sat Feb 20, 10 AM-12 PM",
+      "title": "Schley's Bring Your Own Tree Workshop",
+      "place": "DeLand",
+      "price": "$45 per tree",
+      "note": "Confirm with host.",
+      "url": "https://schleysbonsai.com/products/bring-your-own-tree-workshop"
+    },
+    {
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "when": "Sat Jan 16, 1-4 PM",
+      "title": "Bonsai Society of Brevard January meeting",
+      "place": "St. Timothy's Lutheran Church, Melbourne",
+      "note": "Public welcome.",
+      "url": "https://bonsai-bsf.com/content.aspx?page_id=4091&club_id=685910&item_id=3148706"
+    },
+    {
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "when": "Sun Jan 17, 2-4 PM",
+      "title": "Beginner Bonsai Workshop with Elemental Nursery",
+      "place": "Harry P. Leu Gardens, Orlando",
+      "price": "$83.47-$92.55",
+      "url": "https://www.eventbrite.com/e/beginner-bonsai-workshop-with-elemental-nursery-tickets-2004604855084"
+    },
+    {
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "when": "Sun Jan 17, 2-4 PM",
+      "title": "Bonsai & Cheers Yaupon Holly Bonsai",
+      "place": "Zymarium Meadery, Orlando",
+      "price": "$79.88",
+      "url": "https://www.eventbrite.com/e/bonsai-cheers-at-zymarium-meadery-yaupon-holly-bonsai-tickets-2007690382981"
+    },
+    {
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "when": "Sun Jan 24, 11:30 AM-1:30 PM",
+      "title": "Bonsai & Cheers Chinese Elm Bonsai Workshop",
+      "place": "Home State Brewing Co., Winter Garden",
+      "price": "$79.88",
+      "sold_out": true,
+      "url": "https://www.eventbrite.com/e/bonsai-cheers-at-home-state-brewing-chinese-elm-bonsai-workshop-tickets-2005316919889"
+    },
+    {
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "when": "Sun Feb 14, 2-4 PM",
+      "title": "Bonsai & Cheers Red Cedar Forest",
+      "place": "Zymarium Meadery, Orlando",
+      "price": "$79.88",
+      "url": "https://www.eventbrite.com/e/bonsai-cheers-at-zymarium-meadery-red-cedar-forest-tickets-2007691524395"
+    },
+    {
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "when": "Sat Feb 20, 1-4 PM",
+      "title": "Bonsai Society of Brevard February meeting",
+      "place": "Usually St. Timothy's Lutheran Church, Melbourne",
+      "note": "Confirm with host.",
+      "url": "https://bonsai-bsf.com/content.aspx?page_id=22&club_id=685910&module_id=804962"
+    },
+    {
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "when": "Sat Feb 27, 12-2 PM",
+      "title": "Bonsai & Cheers Crepe Myrtle Bonsai",
+      "place": "Ivanhoe Park Brewing Company, Orlando",
+      "price": "$79.88",
+      "url": "https://www.eventbrite.com/e/bonsai-cheers-at-ivanhoe-park-lager-house-crepe-myrtle-bonsai-tickets-2007689409068"
+    }
   ]
 }
